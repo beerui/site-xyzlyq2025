@@ -1,0 +1,16 @@
+CNAME
+  h_9115cfa70f54a6 1
+index.html
+  h_9115cfa70f54a6 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.39",
+  "base_commit_sha": "98b8d15e6551601d66ceffdd69efad5d7b8eb844",
+  "prompts": {},
+  "humans": {
+    "h_9115cfa70f54a6": {
+      "author": "刘勇杰 <motou2017@163.com>"
+    }
+  }
+}
